@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+scipy
+statsmodels
+joblib
+xlsxwriter
+google-cloud-bigquery
+db-dtypes
+pywin32; sys_platform == 'win32'
