@@ -15,7 +15,7 @@ Identify commercially valuable customer segments, understand the shopping journe
 
 ## Key results
 
-The following full-period KPIs are recorded in the project's Excel Executive Dashboard. Reconcile these against the final Power BI report before publication.
+The following full-period KPIs are recorded in the project's Excel Executive Dashboard. The figures describe the full historical observation window.
 
 | Metric | Value |
 |---|---:|
@@ -53,7 +53,7 @@ flowchart LR
 - Construct RFM features and compare rule-based segments with K-means clusters, using log transformation, scaling, silhouette scores and PCA visualization.
 - Examine first-observed-purchase cohorts and repeat purchasing.
 - Apply exploratory hypothesis tests, effect sizes, Holm correction and customer-level bootstrap confidence intervals.
-- Automate Excel reporting and generate Power BI project definitions with a shared-dimension data model and DAX.
+- Develop interactive Excel dashboards using PivotTables, PivotCharts, slicers, timelines and KPI formulas. Build a six-page Power BI report using Power Query, a shared-dimension data model, DAX measures and interactive visualizations.
 
 ## Dashboard pages
 
@@ -64,7 +64,7 @@ flowchart LR
 5. Conversion and sessions
 6. Statistical and business insights
 
-Dashboard screenshots can be added to `screenshots/` after checking that they display the correct measures and filters.
+Dashboard screenshots are stored in `screenshots/` when available.
 
 ## Business recommendations
 
