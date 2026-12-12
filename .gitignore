@@ -18,3 +18,7 @@ venv/
 PowerBI*/
 data/
 models/
+!excel/
+!excel/*.xlsx
+!powerbi/
+!powerbi/*.pbix
